@@ -1174,14 +1174,22 @@
 
   <script>
     // ================= FIREBASE CONFIG (BELLWETHER-SHOP) =================
-    const FIREBASE_CONFIG = {
-      apiKey: "YOUR_FIREBASE_API_KEY",
+    // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyDP_kZrktFXxMZzkOaVAlnBOD4c_eTqouo",
+  authDomain: "bellwether-shop.firebaseapp.com",
+  databaseURL: "https://bellwether-shop-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "bellwether-shop",
+  storageBucket: "bellwether-shop.firebasestorage.app",
+  messagingSenderId: "55187572692",
+  appId: "1:55187572692:web:88bae2a179ea860831f841",
+  measurementId: "G-FH7CC6WLT9"
+};
       authDomain: "bellwether-shop.firebaseapp.com",
       databaseURL: "https://bellwether-shop-default-rtdb.firebaseio.com",
       projectId: "bellwether-shop",
       appId: "YOUR_FIREBASE_APP_ID"
     };
-
     let db = null;
     try {
       if (!FIREBASE_CONFIG.apiKey.startsWith("YOUR_")) {
